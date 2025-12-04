@@ -1,35 +1,30 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
+import GameBoard from './components/GameBoard';
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
+    <main>
+      <header>
+        <div id="header-title">
+          <h1>Rock, Paper, Scissors!</h1>
+          <h2>An Odin Project exercise</h2>
+          <h3>Powered by React</h3>
+        </div>
+        <div id="header-logos">
+          <img src="/rock.svg" alt="Rock icon" />
+          <img src="/paper.svg" alt="Paper icon" />
+          <img src="/scissors.svg" alt="Scissors icon" />
+        </div>
+      </header>
+      <article>
+        <GameBoard />
+      </article>
+      <footer>
+        <p>Icons are from <a href="https://game-icons.net">game-icons.net</a>. All other content &copy; Micheal McErlean 2025.</p>
+      </footer>
+    </main>
   )
 }
 
-export default App
+export default App;

@@ -1,0 +1,69 @@
+.gameframe {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 300px 1fr;
+}
+
+.scoreboard {
+  display:grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr 120px ;
+  box-shadow: 10px 10px 10px black;
+  border-bottom: 5px ridge burlywood;
+  z-index: 2;
+}
+
+.scoretext {
+  text-align: center;
+  font-size: 2.4rem;
+}
+
+.compicons {
+  display: flex;
+  justify-content: space-around;
+}
+
+.compicon {
+  all: unset;
+  height: 100px;
+  width: 100px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.board {
+  background-color:darkgreen;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.tray {
+  background-color:brown;
+  border-top: 5px ridge burlywood;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.hometray {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.papertray {
+  composes: hometray;
+  border-left: 5px ridge burlywood;
+  border-right: 5px ridge burlywood;
+}
+
+.playtray {
+  border: 2px solid rgb(0, 61, 0);
+  border-radius: 5px;
+  height:100px;
+  width: 100px;
+  box-shadow: inset 10px 10px 0px rgb(0, 61, 0);
+}
